@@ -1638,21 +1638,22 @@
         <div class="hero-content">
           <div class="hero-pill">
             <span class="hero-pill-dot"></span>
-            AI/ML Software Engineer &bull; Open-Source Contributor
+            AI/ML Systems Engineer &bull; Distributed Systems &bull; Open-Source Contributor
           </div>
           <h1 class="hero-title">
             Hi, I'm <span>Amit Manjarly</span>
           </h1>
           <p class="hero-subtitle">
-            An <strong>AI/ML Software Engineer</strong> and active <strong>Open-Source Contributor</strong> (Apple <code
+            An <strong>AI/ML Systems Engineer</strong> and active <strong>Open-Source Contributor</strong> (Apple <code
               style="font-family: var(--font-mono); font-size: 13.5px; background: var(--bg-secondary); padding: 1px 6px; border-radius: 4px;">coremltools</code>,
             NVIDIA <code
               style="font-family: var(--font-mono); font-size: 13.5px; background: var(--bg-secondary); padding: 1px 6px; border-radius: 4px;">NeMo</code>,
             and <code
               style="font-family: var(--font-mono); font-size: 13.5px; background: var(--bg-secondary); padding: 1px 6px; border-radius: 4px;">OpenCV</code>)
-            dedicated to advancing production machine learning beyond surface correlations into <strong>unconfounded
-              causal reasoning</strong> and <strong>mechanistic interpretability</strong>. M.S. in Data Science &amp;
-            Engineering from <strong>Arizona State University</strong> with 3.5 years of engineering service at
+            building <strong>LLM inference engines</strong>, <strong>distributed AI workload orchestrators</strong>,
+            and <strong>distributed ML training systems</strong>—alongside <strong>causal reasoning</strong> and
+            <strong>mechanistic interpretability</strong>. M.S. in Data Science &amp; Engineering from
+            <strong>Arizona State University</strong> with 3.5 years of engineering service at
             <strong>Accenture PLC</strong>, and currently engineering Earth observation digital twins at
             <strong>Resilient</strong>.
           </p>
@@ -2210,45 +2211,44 @@
               <div class="skills-title"><span>💻</span> Core Languages</div>
               <div class="skills-badges">
                 <span class="skill-badge">Python</span>
-                <span class="skill-badge">C++</span>
+                <span class="skill-badge">C++17</span>
                 <span class="skill-badge">Java</span>
                 <span class="skill-badge">SQL</span>
+                <span class="skill-badge">Bash</span>
                 <span class="skill-badge">JavaScript</span>
-                <span class="skill-badge">HTML/CSS</span>
               </div>
             </div>
 
             <div class="skills-group">
-              <div class="skills-title"><span>🧠</span> AI, Deep Learning &amp; Open-Source ML</div>
+              <div class="skills-title"><span>🧠</span> AI, GPU Computing &amp; Open-Source ML</div>
               <div class="skills-badges">
                 <span class="skill-badge">PyTorch</span>
+                <span class="skill-badge">torch.distributed (DDP / ZeRO)</span>
+                <span class="skill-badge">CUDA &amp; Triton</span>
                 <span class="skill-badge">OpenCV</span>
                 <span class="skill-badge">NVIDIA NeMo</span>
                 <span class="skill-badge">Apple CoreML (coremltools)</span>
                 <span class="skill-badge">Hugging Face Transformers</span>
-                <span class="skill-badge">YOLOv11m</span>
+                <span class="skill-badge">W4A16 / W8A16 Quantization</span>
                 <span class="skill-badge">Sparse Autoencoders (SAEs)</span>
                 <span class="skill-badge">Double Machine Learning (DML)</span>
                 <span class="skill-badge">Offline RL (CQL)</span>
                 <span class="skill-badge">Continual Learning (EWC)</span>
-                <span class="skill-badge">CBAM Attention</span>
-                <span class="skill-badge">LoRA / QLoRA</span>
-                <span class="skill-badge">Presto Foundation Models</span>
               </div>
             </div>
 
             <div class="skills-group">
               <div class="skills-title"><span>⚡</span> Distributed Systems &amp; Infrastructure</div>
               <div class="skills-badges">
+                <span class="skill-badge">AsyncIO</span>
                 <span class="skill-badge">Ray Distributed</span>
                 <span class="skill-badge">FastAPI</span>
+                <span class="skill-badge">Kubernetes &amp; Docker</span>
+                <span class="skill-badge">PostgreSQL &amp; SQLite WAL</span>
                 <span class="skill-badge">Redis</span>
-                <span class="skill-badge">Docker &amp; Compose</span>
-                <span class="skill-badge">Uber H3 Spatial Hexagons</span>
+                <span class="skill-badge">Prometheus &amp; OpenTelemetry</span>
                 <span class="skill-badge">Apache Hive &amp; Impala</span>
-                <span class="skill-badge">Oracle ETL</span>
                 <span class="skill-badge">Git &amp; Linux</span>
-                <span class="skill-badge">Polars &amp; Pandas</span>
               </div>
             </div>
           </div>
@@ -2265,24 +2265,130 @@
       <div class="section-header">
         <span class="section-tag">Portfolio Work</span>
         <h2 class="section-title">Projects &amp; Systems</h2>
-        <p class="section-desc">Production causal policy engines, mechanistic interpretability, and deep learning
-          architectures.</p>
+        <p class="section-desc">Flagship AI infrastructure, distributed ML systems, open-source contributions, and
+          causal/interpretability engines.</p>
       </div>
 
       <!-- Filter Controls -->
       <div class="projects-filter">
         <button class="filter-btn active" data-category="all" onclick="filterProjects(event, 'all')">All
           Projects</button>
+        <button class="filter-btn" data-category="infra" onclick="filterProjects(event, 'infra')">AI Infra &amp;
+          Systems</button>
         <button class="filter-btn" data-category="opensource" onclick="filterProjects(event, 'opensource')">Open
           Source</button>
-        <button class="filter-btn" data-category="causal" onclick="filterProjects(event, 'causal')">Causal &amp;
-          Systems</button>
+        <button class="filter-btn" data-category="causal" onclick="filterProjects(event, 'causal')">Causal ML</button>
         <button class="filter-btn" data-category="vision" onclick="filterProjects(event, 'vision')">Perception &amp;
           LLMs</button>
       </div>
 
       <!-- Projects Grid -->
       <div class="projects-grid" id="projectsGrid">
+
+        <!-- Flagship 1: LLM Inference System -->
+        <div class="project-card" data-category="infra">
+          <div class="project-thumb">
+            <span class="project-category-tag">Flagship &bull; AI Inference Infra</span>
+            <img src="llm_inference_batching.png" alt="LLM Inference Continuous Batching Benchmark" />
+          </div>
+          <div class="project-body">
+            <div class="project-header-row">
+              <h3 class="project-title">LLM Inference Engine: Continuous Batching &amp; Quantization</h3>
+              <div class="project-links">
+                <a href="https://github.com/Manjarly/llm-inference-system" target="_blank" rel="noopener noreferrer"
+                  class="project-link-icon" aria-label="GitHub Repository">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                    fill="currentColor">
+                    <path
+                      d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+            <p class="project-desc">
+              High-throughput PyTorch/FastAPI serving engine with true batched prefill &amp; decode
+              (<code>BatchedKVCache</code> slot compaction), W8A16/W4A16 quantization (4.17&times; compression),
+              OpenAI SSE streaming, and 4 ADRs. Achieved <strong>37.4 tok/s</strong> (1.67&times; vs sequential,
+              1.90&times; vs static) and <strong>8.7&times; lower median TTFT</strong> on Apple M3 MPS.
+            </p>
+            <div class="project-tags">
+              <span class="project-tag">Continuous Batching</span>
+              <span class="project-tag">KV-Cache</span>
+              <span class="project-tag">W4A16 / W8A16</span>
+              <span class="project-tag">FastAPI SSE</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Flagship 2: Distributed AI Workload Orchestrator -->
+        <div class="project-card" data-category="infra">
+          <div class="project-thumb">
+            <span class="project-category-tag">Flagship &bull; Distributed Systems</span>
+            <img src="orchestrator_scaling.png" alt="Distributed AI Workload Orchestrator Scaling Curve" />
+          </div>
+          <div class="project-body">
+            <div class="project-header-row">
+              <h3 class="project-title">Distributed AI Workload Orchestration Engine</h3>
+              <div class="project-links">
+                <a href="https://github.com/Manjarly/Distributed_AI_Workload_Operator" target="_blank"
+                  rel="noopener noreferrer" class="project-link-icon" aria-label="GitHub Repository">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                    fill="currentColor">
+                    <path
+                      d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+            <p class="project-desc">
+              Control plane &amp; AsyncIO worker runtime with a compiled <strong>C++17 scheduler</strong> (11&times;
+              faster P50 than Python), DAG execution, Multi-Tenant DRF (4.8&times; lower quiet-tenant P50),
+              leases + monotonic fencing tokens, and 5 ADRs. Verified <strong>30.78&times;</strong> local scaling
+              (1&rarr;32 workers) and <strong>36/36 zero-loss recovery</strong> under 50% mid-flight worker kills.
+            </p>
+            <div class="project-tags">
+              <span class="project-tag">C++17 Scheduler</span>
+              <span class="project-tag">Leases &amp; Fencing</span>
+              <span class="project-tag">DAG &amp; DRF</span>
+              <span class="project-tag">Kubernetes / Docker</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Flagship 3: Distributed ML Training Platform -->
+        <div class="project-card" data-category="infra">
+          <div class="project-thumb">
+            <span class="project-category-tag">Flagship &bull; ML Systems &amp; Kernels</span>
+            <img src="training_kernel_fusion.png" alt="Distributed ML Training Kernel Fusion Benchmark" />
+          </div>
+          <div class="project-body">
+            <div class="project-header-row">
+              <h3 class="project-title">Distributed ML Training &amp; Performance Platform</h3>
+              <div class="project-links">
+                <a href="https://github.com/Manjarly/Distributed_ML_Training_and_Performance_Engineering_Platform"
+                  target="_blank" rel="noopener noreferrer" class="project-link-icon" aria-label="GitHub Repository">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                    fill="currentColor">
+                    <path
+                      d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+            <p class="project-desc">
+              First-principles PyTorch + C++17 + Triton training stack with Bucketed Overlap DDP (<strong>2.9&times;
+              lower</strong> post-backward comm wait), ZeRO-1 sharded AdamW (<strong>4.09&times; smaller</strong>
+              optimizer state), fused RMSNorm (<strong>1.91&times;</strong> speedup, 35 GB/s) &amp; SwiGLU kernels,
+              atomic SHA-256 checkpointing, and 5 ADRs.
+            </p>
+            <div class="project-tags">
+              <span class="project-tag">Bucketed DDP</span>
+              <span class="project-tag">ZeRO-1 Sharding</span>
+              <span class="project-tag">Triton &amp; C++17</span>
+              <span class="project-tag">Atomic Checkpoints</span>
+            </div>
+          </div>
+        </div>
 
         <!-- Project: OpenCV Core -->
         <div class="project-card" data-category="opensource">
@@ -2488,7 +2594,7 @@
             <div class="project-header-row">
               <h3 class="project-title">Open-World Continual Perception (YOLOv11m)</h3>
               <div class="project-links">
-                <a href="https://github.com/Manjarly/open-world-continual-learning" target="_blank"
+                <a href="https://github.com/Manjarly/Autonomous_Driving_Continual_Learning_Waymo" target="_blank"
                   rel="noopener noreferrer" class="project-link-icon" aria-label="GitHub Repository">
                   <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
                     fill="currentColor">
@@ -2522,7 +2628,7 @@
             <div class="project-header-row">
               <h3 class="project-title">STaR: Self-Taught Reasoner Bootstrapping</h3>
               <div class="project-links">
-                <a href="https://github.com/Manjarly/LLM-Finetuning-Math-Reasoning" target="_blank"
+                <a href="https://github.com/Manjarly/LLM-Fine-Tuning-for-Enhanced-Mathematical-Reasoning-STaR" target="_blank"
                   rel="noopener noreferrer" class="project-link-icon" aria-label="GitHub Repository">
                   <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
                     fill="currentColor">
@@ -2544,107 +2650,6 @@
             </div>
           </div>
         </div>
-
-        <!-- Project 6: Nexus RAG Agent -->
-        <div class="project-card" data-category="causal">
-          <div class="project-thumb">
-            <span class="project-category-tag">Agentic RAG &bull; Hackathon</span>
-            <img src="nexus_agent.jpg" alt="Nexus RAG Agent" />
-          </div>
-          <div class="project-body">
-            <div class="project-header-row">
-              <h3 class="project-title">Nexus: Continual Knowledge Agent</h3>
-              <div class="project-links">
-                <a href="https://github.com/Manjarly/nexus-agent" target="_blank" rel="noopener noreferrer"
-                  class="project-link-icon" aria-label="GitHub Repository">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
-                    fill="currentColor">
-                    <path
-                      d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z" />
-                  </svg>
-                </a>
-              </div>
-            </div>
-            <p class="project-desc">
-              Mistral AI Worldwide Hackathon 2026 entry. Confidence-gated routing system that queries local vector
-              stores and automatically triggers fallback live search via Tavily API when retrieval confidence falls
-              below 0.65.
-            </p>
-            <div class="project-tags">
-              <span class="project-tag">Mistral AI</span>
-              <span class="project-tag">Tavily Fallback</span>
-              <span class="project-tag">FastAPI</span>
-              <span class="project-tag">Docker Compose</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Project 7: Hybrid RecSys -->
-        <div class="project-card" data-category="causal">
-          <div class="project-thumb">
-            <span class="project-category-tag">RecSys &bull; Two-Tower</span>
-            <img src="movie_recommender.jpg" alt="Hybrid Movie Recommender" />
-          </div>
-          <div class="project-body">
-            <div class="project-header-row">
-              <h3 class="project-title">Hybrid Neural Recommender Engine</h3>
-              <div class="project-links">
-                <a href="https://github.com/Manjarly/Hybrid-Movie-Recommendation-System" target="_blank"
-                  rel="noopener noreferrer" class="project-link-icon" aria-label="GitHub Repository">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
-                    fill="currentColor">
-                    <path
-                      d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z" />
-                  </svg>
-                </a>
-              </div>
-            </div>
-            <p class="project-desc">
-              Two-tower recommendation system blending collaborative latent factor SVD matrix factorization with TF-IDF
-              content similarity, adaptively weighted by individual user interaction density.
-            </p>
-            <div class="project-tags">
-              <span class="project-tag">SVD Matrix Factorization</span>
-              <span class="project-tag">Two-Tower</span>
-              <span class="project-tag">Scikit-learn</span>
-              <span class="project-tag">MovieLens</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Project 8: DCGAN -->
-        <div class="project-card" data-category="vision">
-          <div class="project-thumb">
-            <span class="project-category-tag">Generative AI &bull; PyTorch</span>
-            <img src="gan_synthesis.jpg" alt="DCGAN Digit Synthesis" />
-          </div>
-          <div class="project-body">
-            <div class="project-header-row">
-              <h3 class="project-title">Deep Convolutional GAN (DCGAN)</h3>
-              <div class="project-links">
-                <a href="https://github.com/Manjarly/GAN-Digit-Synthesis" target="_blank" rel="noopener noreferrer"
-                  class="project-link-icon" aria-label="GitHub Repository">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
-                    fill="currentColor">
-                    <path
-                      d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z" />
-                  </svg>
-                </a>
-              </div>
-            </div>
-            <p class="project-desc">
-              Minimax game dynamics training convolutional generator and discriminator networks from a 100-dimensional
-              Gaussian prior, producing synthetic handwritten digits with zero mode collapse.
-            </p>
-            <div class="project-tags">
-              <span class="project-tag">DCGAN</span>
-              <span class="project-tag">Minimax Dynamics</span>
-              <span class="project-tag">PyTorch</span>
-              <span class="project-tag">CUDA</span>
-            </div>
-          </div>
-        </div>
-
 
       </div>
     </div>
@@ -2675,13 +2680,12 @@
 
         <div class="terminal-body">
           <div class="terminal-chips">
+            <button class="prompt-chip" onclick="quickAsk('LLM Inference Engine')">LLM Inference Engine</button>
+            <button class="prompt-chip" onclick="quickAsk('Distributed AI Workload Orchestrator')">Workload Orchestrator (C++17)</button>
+            <button class="prompt-chip" onclick="quickAsk('Distributed ML Training Platform')">Distributed Training &amp; Kernels</button>
             <button class="prompt-chip" onclick="quickAsk('Open Source Contributions')">Open Source (OpenCV, NVIDIA, Apple)</button>
             <button class="prompt-chip" onclick="quickAsk('Resilient Digital Twins')">Resilient Work</button>
             <button class="prompt-chip" onclick="quickAsk('Counterflow Dynamic Pricing')">Counterflow Causal ML</button>
-            <button class="prompt-chip" onclick="quickAsk('Interp Circuit Sparse Autoencoders')">Mechanistic
-              SAEs</button>
-            <button class="prompt-chip" onclick="quickAsk('Continual Perception YOLOv11m')">Continual
-              Perception</button>
             <button class="prompt-chip" onclick="quickAsk('Accenture Background')">Accenture Background</button>
           </div>
 
@@ -2855,6 +2859,15 @@
     // Terminal Q&A System
     function getTerminalReply(q) {
       const t = q.toLowerCase();
+      if (t.includes('inference') || t.includes('continuous batching') || t.includes('kv-cache') || t.includes('quantization')) {
+        return "LLM Inference System (github.com/Manjarly/llm-inference-system) is a modular PyTorch/FastAPI serving engine with true batched prefill & decode via BatchedKVCache (dynamic slot compaction + leading-pad trimming), thread-safe scheduling with prefill token budgets, W8A16/W4A16 quantization, and 4 ADRs.\n• Measured (Apple M3 MPS, Qwen2.5-0.5B): 37.4 tok/s continuous batching (1.67x vs sequential, 1.90x vs static), 8.7x lower median TTFT (6,193.7ms -> 715.2ms), and 4.17x W4A16 memory compression (1,884.6MB -> 451.8MB).";
+      }
+      if (t.includes('orchestrat') || t.includes('fencing') || t.includes('scheduler') || t.includes('drf') || t.includes('lease')) {
+        return "Distributed AI Workload Orchestration Engine (github.com/Manjarly/Distributed_AI_Workload_Operator) is an AI workload control plane & AsyncIO worker runtime with a compiled C++17 native scheduler, ACID SQLite WAL state store, DAG dependency resolution, leases + monotonic fencing tokens, full-jitter retries + DLQ, and 5 ADRs.\n• Measured (Single-Host Apple Silicon): 11.02x faster P50 scheduling in C++17 vs Python at 100 jobs (4.04x at 2,500 jobs), 30.78x scaling across 1->32 local workers (1,307.7 jobs/s), 4.8x lower quiet-tenant P50 under DRF vs FIFO, and 36/36 zero-loss recovery under 50% mid-flight worker kills.";
+      }
+      if (t.includes('training') || t.includes('ddp') || t.includes('zero') || t.includes('triton') || t.includes('kernel') || t.includes('rmsnorm')) {
+        return "Distributed ML Training & Performance Engineering Platform (github.com/Manjarly/Distributed_ML_Training_and_Performance_Engineering_Platform) implements Bucketed Overlap DDP (async backward-hook AllReduce), ZeRO-1 sharded AdamW, Triton CUDA + multi-threaded C++17 fused RMSNorm & SwiGLU kernels, atomic SHA-256 distributed checkpointing, and 5 ADRs.\n• Measured: 2.9x lower post-backward comm wait (17.24ms -> 5.93ms) and +16% throughput on 4-rank CPU gloo, 4.09x smaller Rank-0 optimizer state with ZeRO-1 (16.51MB -> 4.04MB), and 1.91x faster RMSNorm (35.01 GB/s) / 1.20x faster SwiGLU vs PyTorch eager.";
+      }
       if (t.includes('open source') || t.includes('opensource') || t.includes('apple') || t.includes('coreml') || t.includes('nemo') || t.includes('nvidia') || t.includes('opencv') || t.includes('mask r-cnn') || t.includes('maskrcnn') || t.includes('pr') || t.includes('hypot') || t.includes('diffusion') || t.includes('nms')) {
         return "Amit is an active open-source contributor to premier AI, computer vision & systems frameworks:\n\n1. OpenCV (opencv/opencv — 2 Merged PRs in v5.2):\n• PR #31865 (Merged): Capped long-side scaling to 1333px in Mask R-CNN ONNX preprocessing alongside the 800px short-side target, preventing oversized input tensors on wide/tall images.\n• PR #30687 (Merged): Enforced consistent NMSBoxes execution across all backends for YOLOv4/v5/v8 ONNX models and guarded against empty-tuple box retention.\n\n2. NVIDIA (NVIDIA-NeMo/Speech):\n• PR #16408: Hardened NCSN++ score-based diffusion model backbones in NeMo Audio collections with descriptive exceptions, BigGAN conditioning validation, and 4 test suites (17 tests passing).\n• PR #16407: Fixed boolean CLI flag parsing in ASR manifest duration estimation scripts with regression tests.\n\n3. Apple (apple/coremltools):\n• PR #2896: Added torch.hypot to PyTorch converter with MIL ops (mb.square, mb.add, mb.sqrt), dynamic dtype promotion, TorchScript/TorchExport broadcasting, and 28 unit tests.\n• PR #2895: Added torch.deg2rad & torch.rad2deg converter ops for Apple Neural Engine geometric vision models with 40 unit tests.\n• RangeDim flexible bounds validation & developer guideline documentation fixes.";
       }
